@@ -3,13 +3,15 @@ from dataclasses import dataclass, fields
 
 import pandas as pd
 
+from workbench import DATA_DIR
+
 _CSV_PATHS = {
-    "calendar_events": "data/processed/calendar_events.csv",
-    "emails": "data/processed/emails.csv",
-    "analytics_data": "data/processed/analytics_data.csv",
-    "project_tasks": "data/processed/project_tasks.csv",
-    "crm_data": "data/processed/customer_relationship_manager_data.csv",
-    "directory_emails": "data/raw/email_addresses.csv",
+    "calendar_events": DATA_DIR / "processed" / "calendar_events.csv",
+    "emails": DATA_DIR / "processed" / "emails.csv",
+    "analytics_data": DATA_DIR / "processed" / "analytics_data.csv",
+    "project_tasks": DATA_DIR / "processed" / "project_tasks.csv",
+    "crm_data": DATA_DIR / "processed" / "customer_relationship_manager_data.csv",
+    "directory_emails": DATA_DIR / "raw" / "email_addresses.csv",
 }
 
 

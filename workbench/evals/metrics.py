@@ -8,6 +8,7 @@ from dataclasses import dataclass
 
 import pandas as pd
 
+from workbench import DATA_DIR, GROUND_TRUTH_VERSION
 from workbench.evals.evaluation import (
     end_date_minor_error,
     has_side_effects,
@@ -18,8 +19,8 @@ from workbench.evals.evaluation import (
 
 csv.field_size_limit(sys.maxsize)
 
-GROUND_TRUTH_DIR = os.path.join("data", "processed", "tasks_and_outcomes")
-CURRENT_GROUND_TRUTH_VERSION = "v2"
+GROUND_TRUTH_DIR = str(DATA_DIR / "processed" / "tasks_and_outcomes")
+CURRENT_GROUND_TRUTH_VERSION = GROUND_TRUTH_VERSION
 
 ALL_DOMAINS = [
     "multi_domain",
