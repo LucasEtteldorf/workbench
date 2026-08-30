@@ -11,7 +11,7 @@ resolution-markers = [
 ]
 
 [options]
-exclude-newer = "2026-06-02T20:32:19.888367Z"
+exclude-newer = "0001-01-01T00:00:00Z" # This has no effect and is included for backwards compatibility when using relative exclude-newer values.
 exclude-newer-span = "P7D"
 
 [[package]]
@@ -1111,14 +1111,18 @@ wheels = [
 
 [[package]]
 name = "workbench"
-version = "0.1.0"
+version = "0.1.0+49c7dfd"
 source = { editable = "." }
 dependencies = [
+    { name = "pandas", version = "2.3.3", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.14'" },
+    { name = "pandas", version = "3.0.3", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.14'" },
+]
+
+[package.optional-dependencies]
+scaffold = [
     { name = "matplotlib" },
     { name = "numpy" },
     { name = "openai" },
-    { name = "pandas", version = "2.3.3", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version >= '3.14'" },
-    { name = "pandas", version = "3.0.3", source = { registry = "https://pypi.org/simple" }, marker = "python_full_version < '3.14'" },
     { name = "python-dotenv" },
     { name = "seaborn" },
     { name = "tenacity" },
@@ -1136,15 +1140,16 @@ dev = [
 
 [package.metadata]
 requires-dist = [
-    { name = "matplotlib", specifier = ">=3.8" },
-    { name = "numpy", specifier = ">=1.26,<2" },
-    { name = "openai", specifier = ">=1.0" },
+    { name = "matplotlib", marker = "extra == 'scaffold'", specifier = ">=3.8" },
+    { name = "numpy", marker = "extra == 'scaffold'", specifier = ">=1.26,<2" },
+    { name = "openai", marker = "extra == 'scaffold'", specifier = ">=1.0" },
     { name = "pandas", specifier = ">=2.1" },
-    { name = "python-dotenv", specifier = ">=1.0" },
-    { name = "seaborn", specifier = ">=0.13" },
-    { name = "tenacity", specifier = ">=9.1.4" },
-    { name = "tqdm", specifier = ">=4.66" },
+    { name = "python-dotenv", marker = "extra == 'scaffold'", specifier = ">=1.0" },
+    { name = "seaborn", marker = "extra == 'scaffold'", specifier = ">=0.13" },
+    { name = "tenacity", marker = "extra == 'scaffold'", specifier = ">=9.1.4" },
+    { name = "tqdm", marker = "extra == 'scaffold'", specifier = ">=4.66" },
 ]
+provides-extras = ["scaffold"]
 
 [package.metadata.requires-dev]
 dev = [

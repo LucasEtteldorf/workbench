@@ -4,10 +4,16 @@ version = "0.1.0+49c7dfd"
 description = "LLM tool-use evaluation benchmark"
 requires-python = ">=3.12"
 dependencies = [
+    "pandas>=2.1",
+]
+
+# The tools and the grader need pandas alone. Everything else belongs to the inference
+# scaffold and the plotting scripts, which a consumer of the benchmark never imports.
+[project.optional-dependencies]
+scaffold = [
     "matplotlib>=3.8",
     "numpy>=1.26,<2",
     "openai>=1.0",
-    "pandas>=2.1",
     "python-dotenv>=1.0",
     "seaborn>=0.13",
     "tenacity>=9.1.4",
