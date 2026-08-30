@@ -4,7 +4,7 @@ from pathlib import Path
 
 import pytest
 
-from src.evals.metrics import (
+from workbench.evals.metrics import (
     CURRENT_GROUND_TRUTH_VERSION,
     get_latest_results_from_dir,
     get_latest_results_path,

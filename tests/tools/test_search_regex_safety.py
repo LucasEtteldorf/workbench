@@ -3,9 +3,9 @@ import json
 import pandas as pd
 import pytest
 
-from src.tools import calendar, company_directory, project_management
-from src.tools import customer_relationship_manager as crm
-from src.tools.state import get_state, reset_state
+from workbench.tools import calendar, company_directory, project_management
+from workbench.tools import customer_relationship_manager as crm
+from workbench.tools.state import get_state, reset_state
 
 
 @pytest.fixture(autouse=True)

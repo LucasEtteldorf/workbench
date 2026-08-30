@@ -11,9 +11,9 @@ from dataclasses import asdict
 import openai
 import pandas as pd
 
-from src.data_generation.data_generation_utils import HARDCODED_CURRENT_TIME
-from src.evals.actions import convert_intermediate_step_to_function_call
-from src.evals.agent import (
+from workbench.data_generation.data_generation_utils import HARDCODED_CURRENT_TIME
+from workbench.evals.actions import convert_intermediate_step_to_function_call
+from workbench.evals.agent import (
     AGENT_STOPPED_MESSAGE,
     MODEL_REGISTRY,
     AgentResult,
@@ -23,10 +23,10 @@ from src.evals.agent import (
     run_agent,
     run_agent_structured,
 )
-from src.evals.metrics import CURRENT_GROUND_TRUTH_VERSION
-from src.tools.state import reset_state
-from src.tools.tool import Tool
-from src.tools.toolkits import (
+from workbench.evals.metrics import CURRENT_GROUND_TRUTH_VERSION
+from workbench.tools.state import reset_state
+from workbench.tools.tool import Tool
+from workbench.tools.toolkits import (
     analytics_toolkit,
     calendar_toolkit,
     company_directory_toolkit,

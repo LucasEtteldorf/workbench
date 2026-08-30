@@ -1,6 +1,6 @@
 import pandas as pd
 
-from src.tools._utils import generate_next_id
+from workbench.tools._utils import generate_next_id
 
 
 def test_generate_next_id_increments_max():

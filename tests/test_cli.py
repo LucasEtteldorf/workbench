@@ -1,6 +1,6 @@
 import pytest
 
-from src.cli import generate_data
+from workbench.cli import generate_data
 
 
 def test_generate_data_refuses_without_force(monkeypatch: pytest.MonkeyPatch, capsys: pytest.CaptureFixture[str]):

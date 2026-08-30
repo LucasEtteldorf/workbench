@@ -8,7 +8,7 @@ _PROJECT_ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(_PROJECT_ROOT))
 load_dotenv(_PROJECT_ROOT / ".env")
 
-from src.evals.inference import AVAILABLE_LLMS, generate_results  # noqa: E402
+from workbench.evals.inference import AVAILABLE_LLMS, generate_results  # noqa: E402
 
 DEFAULT_TASK_PATHS = [
     "data/processed/tasks_and_outcomes/email_tasks_and_outcomes.csv",

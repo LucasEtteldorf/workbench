@@ -5,7 +5,7 @@ import matplotlib.pyplot as plt
 import pandas as pd
 import seaborn as sns
 
-from src.evals.metrics import ALL_DOMAINS, calculate_metrics, get_latest_results_path
+from workbench.evals.metrics import ALL_DOMAINS, calculate_metrics, get_latest_results_path
 
 parser = argparse.ArgumentParser()
 parser.add_argument("--model", type=str, default="gpt-5-nano", help="Model name to plot errors for.")

@@ -32,7 +32,7 @@ sys.path.insert(0, str(_ROOT))
 
 from scripts.evals.generate_results_summary import OUTPUT_PATH as MODEL_RESULTS_PATH  # noqa: E402
 from scripts.evals.generate_results_summary import RETRO_MODELS, TOOLS  # noqa: E402
-from src.evals.metrics import (  # noqa: E402
+from workbench.evals.metrics import (  # noqa: E402
     RESULTS_SUFFIXES,
     ground_truth_path,
     ground_truth_version_for_results,

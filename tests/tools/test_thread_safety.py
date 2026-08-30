@@ -1,7 +1,7 @@
 import threading
 
-from src.tools import calendar, email
-from src.tools.state import get_state, reset_state
+from workbench.tools import calendar, email
+from workbench.tools.state import get_state, reset_state
 
 
 def test_thread_local_state_is_independent():

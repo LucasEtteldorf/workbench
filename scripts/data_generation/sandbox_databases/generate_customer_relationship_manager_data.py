@@ -8,7 +8,7 @@ import pandas as pd
 from tqdm import tqdm
 
 import scripts.data_generation.sandbox_databases.generate_project_management_data as pm_data
-from src.data_generation.data_generation_utils import HARDCODED_CURRENT_TIME
+from workbench.data_generation.data_generation_utils import HARDCODED_CURRENT_TIME
 
 SEED_DATA_DIR = Path(__file__).parent.parent / "seed_data"
 CRM_SEED = json.loads((SEED_DATA_DIR / "crm.json").read_text())

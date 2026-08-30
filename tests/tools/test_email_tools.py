@@ -3,8 +3,8 @@ from collections.abc import Mapping, Sequence
 
 import pandas as pd
 
-from src.tools import email
-from src.tools.state import get_state
+from workbench.tools import email
+from workbench.tools.state import get_state
 
 # Sample data for emails
 test_emails = [

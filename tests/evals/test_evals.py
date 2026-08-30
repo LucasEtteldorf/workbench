@@ -1,6 +1,6 @@
 import pytest
 
-from src.evals.evaluation import has_side_effects, is_correct
+from workbench.evals.evaluation import has_side_effects, is_correct
 
 
 def test_is_correct_single_action():

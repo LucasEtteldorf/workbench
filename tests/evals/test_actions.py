@@ -1,10 +1,10 @@
-from src.evals.actions import (
+from workbench.evals.actions import (
     _TOOL_DISPATCH,
     convert_intermediate_step_to_function_call,
     execute_actions_and_reset_state,
 )
-from src.tools.state import get_state, reset_state
-from src.tools.toolkits import all_tools
+from workbench.tools.state import get_state, reset_state
+from workbench.tools.toolkits import all_tools
 
 
 def test_convert_intermediate_step_simple():

@@ -2,15 +2,15 @@ import json
 
 import pandas as pd
 
-from src.tools._utils import (
+from workbench.tools._utils import (
     DEFAULT_SEARCH_RESULT_LIMIT,
     delete_record,
     generate_next_id,
     get_record_field,
     normalize_email,
 )
-from src.tools.state import get_state
-from src.tools.tool import tool
+from workbench.tools.state import get_state
+from workbench.tools.tool import tool
 
 
 @tool("calendar.get_event_information_by_id")

@@ -4,7 +4,7 @@ import numpy as np
 import pandas as pd
 from tqdm import tqdm
 
-from src.data_generation.data_generation_utils import create_calendar_event
+from workbench.data_generation.data_generation_utils import create_calendar_event
 
 
 def generate_data() -> None:

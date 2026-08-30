@@ -2,8 +2,8 @@ import json
 
 import pandas as pd
 
-from src.tools import analytics
-from src.tools.state import get_state
+from workbench.tools import analytics
+from workbench.tools.state import get_state
 
 # Sample analytics data for testing
 test_analytics_data = [

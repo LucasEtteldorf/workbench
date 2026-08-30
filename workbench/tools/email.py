@@ -2,8 +2,8 @@ import json
 
 import pandas as pd
 
-from src.data_generation.data_generation_utils import HARDCODED_CURRENT_TIME
-from src.tools._utils import (
+from workbench.data_generation.data_generation_utils import HARDCODED_CURRENT_TIME
+from workbench.tools._utils import (
     DEFAULT_SEARCH_RESULT_LIMIT,
     delete_record,
     generate_next_id,
@@ -11,8 +11,8 @@ from src.tools._utils import (
     normalize_email,
     validate_email,
 )
-from src.tools.state import get_state
-from src.tools.tool import tool
+from workbench.tools.state import get_state
+from workbench.tools.tool import tool
 
 
 @tool("email.get_email_information_by_id")

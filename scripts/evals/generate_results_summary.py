@@ -17,7 +17,7 @@ from pathlib import Path
 _ROOT = Path(__file__).resolve().parents[2]
 sys.path.insert(0, str(_ROOT))
 
-from src.evals.metrics import (  # noqa: E402
+from workbench.evals.metrics import (  # noqa: E402
     get_latest_results_from_dir,
     get_latest_results_path,
     ground_truth_version_for_results,

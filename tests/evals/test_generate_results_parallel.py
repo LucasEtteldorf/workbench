@@ -4,9 +4,9 @@ from unittest.mock import MagicMock, patch
 
 import pandas as pd
 
-from src.evals.agent import AgentResult, Route
-from src.evals.inference import generate_results
-from src.tools.tool import Tool
+from workbench.evals.agent import AgentResult, Route
+from workbench.evals.inference import generate_results
+from workbench.tools.tool import Tool
 
 _FAKE_ROUTE = Route("openai/gpt-4", "https://openrouter.ai/api/v1", "fake-key", "openrouter", True)
 
@@ -29,9 +29,9 @@ def _mock_run_agent(
     return _make_agent_result()
 
 
-@patch("src.evals.inference.reset_state")
-@patch("src.evals.inference.resolve_route", return_value=_FAKE_ROUTE)
-@patch("src.evals.inference.run_agent", side_effect=_mock_run_agent)
+@patch("workbench.evals.inference.reset_state")
+@patch("workbench.evals.inference.resolve_route", return_value=_FAKE_ROUTE)
+@patch("workbench.evals.inference.run_agent", side_effect=_mock_run_agent)
 def test_parallel_produces_same_results_as_sequential(
     _mock_agent: MagicMock, _mock_route: MagicMock, _mock_reset: MagicMock
 ):

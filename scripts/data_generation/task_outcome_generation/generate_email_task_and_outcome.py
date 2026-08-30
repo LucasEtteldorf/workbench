@@ -3,7 +3,7 @@ from typing import Any
 
 import pandas as pd
 
-from src.data_generation.data_generation_utils import (
+from workbench.data_generation.data_generation_utils import (
     HARDCODED_CURRENT_TIME,
     generate_and_write_tasks_and_outcomes,
     get_first_name,

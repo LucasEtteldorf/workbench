@@ -1,8 +1,8 @@
 import pytest
 
-from src.evals import agent
-from src.evals.agent import resolve_route
-from src.tools.tool import Tool
+from workbench.evals import agent
+from workbench.evals.agent import resolve_route
+from workbench.tools.tool import Tool
 
 
 def _clear_keys(monkeypatch: pytest.MonkeyPatch):

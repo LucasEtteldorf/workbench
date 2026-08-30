@@ -17,7 +17,7 @@ from scripts.evals.estimate_model_costs import (  # noqa: E402
     PRICING,
     _structured_call_overhead_chars,
 )
-from src.evals.metrics import get_latest_results_from_dir  # noqa: E402
+from workbench.evals.metrics import get_latest_results_from_dir  # noqa: E402
 
 TOTAL_TASKS = 690
 

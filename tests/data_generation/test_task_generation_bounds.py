@@ -2,7 +2,7 @@ import itertools
 
 import pytest
 
-from src.data_generation.data_generation_utils import generate_all_tasks_and_outcomes
+from workbench.data_generation.data_generation_utils import generate_all_tasks_and_outcomes
 
 
 def test_raises_when_template_cannot_produce_enough_unique_tasks():

@@ -5,9 +5,9 @@ import logging
 
 import pandas as pd
 
-from src.tools.state import get_state, reset_state
-from src.tools.tool import Tool
-from src.tools.toolkits import all_tools
+from workbench.tools.state import get_state, reset_state
+from workbench.tools.tool import Tool
+from workbench.tools.toolkits import all_tools
 
 logger = logging.getLogger(__name__)
 

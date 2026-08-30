@@ -1,7 +1,7 @@
 import httpx
 import openai
 
-from src.evals.inference import _is_context_window_error
+from workbench.evals.inference import _is_context_window_error
 
 _REQUEST = httpx.Request("POST", "https://openrouter.ai/api/v1/chat/completions")
 

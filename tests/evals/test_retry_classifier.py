@@ -1,7 +1,7 @@
 import httpx
 import openai
 
-from src.evals.agent import _HARD_DEADLINE_SECONDS, _is_retryable
+from workbench.evals.agent import _HARD_DEADLINE_SECONDS, _is_retryable
 
 _REQUEST = httpx.Request("POST", "https://openrouter.ai/api/v1/chat/completions")
 

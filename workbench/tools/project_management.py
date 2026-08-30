@@ -2,14 +2,14 @@ import json
 
 import pandas as pd
 
-from src.tools._utils import (
+from workbench.tools._utils import (
     delete_record,
     generate_next_id,
     get_record_field,
     normalize_email,
 )
-from src.tools.state import get_state
-from src.tools.tool import tool
+from workbench.tools.state import get_state
+from workbench.tools.tool import tool
 
 VALID_LISTS = ["Backlog", "In Progress", "In Review", "Completed"]
 VALID_BOARDS = ["Back end", "Front end", "Design"]

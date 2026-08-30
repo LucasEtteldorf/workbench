@@ -2,9 +2,9 @@ import json
 
 import pandas as pd
 
-from src.tools._utils import filter_by_date_range
-from src.tools.state import get_state
-from src.tools.tool import tool
+from workbench.tools._utils import filter_by_date_range
+from workbench.tools.state import get_state
+from workbench.tools.tool import tool
 
 VALID_VALUES_TO_PLOT = [
     "total_visits",

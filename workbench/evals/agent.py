@@ -11,7 +11,7 @@ import openai
 from openai.types.chat import ChatCompletion
 from tenacity import RetryCallState, retry, retry_if_exception, stop_after_attempt, wait_random_exponential
 
-from src.tools.tool import Tool, render_tool_description, tool_to_openai_schema
+from workbench.tools.tool import Tool, render_tool_description, tool_to_openai_schema
 
 PREFIX = "Respond to the human as helpfully and accurately as possible. You have access to the following tools:"
 

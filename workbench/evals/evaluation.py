@@ -1,8 +1,8 @@
 import pandas as pd
 
-from src.evals.actions import execute_actions_and_reset_state
-from src.tools.state import get_state, reset_state
-from src.tools.toolkits import tools_with_side_effects
+from workbench.evals.actions import execute_actions_and_reset_state
+from workbench.tools.state import get_state, reset_state
+from workbench.tools.toolkits import tools_with_side_effects
 
 BENCHMARK_END_DATE = "2023-11-29"
 BENCHMARK_END_DATE_OFF_BY_ONE = "2023-11-30"

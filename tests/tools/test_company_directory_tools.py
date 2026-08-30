@@ -2,8 +2,8 @@ import json
 
 import pandas as pd
 
-from src.tools import company_directory
-from src.tools.state import get_state
+from workbench.tools import company_directory
+from workbench.tools.state import get_state
 
 
 def _set_directory(emails: list[str]):

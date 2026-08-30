@@ -5,14 +5,14 @@ from typing import Any
 import numpy as np
 import pandas as pd
 
-from src.data_generation.data_generation_utils import (
+from workbench.data_generation.data_generation_utils import (
     HARDCODED_CURRENT_TIME,
     generate_and_write_tasks_and_outcomes,
     get_natural_language_date,
 )
-from src.tools import analytics
-from src.tools.analytics import METRIC_NAMES, METRICS
-from src.tools.state import get_state
+from workbench.tools import analytics
+from workbench.tools.analytics import METRIC_NAMES, METRICS
+from workbench.tools.state import get_state
 
 dates: Any = None
 metric_naming_dict: Any = None

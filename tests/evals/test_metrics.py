@@ -1,6 +1,6 @@
 import pandas as pd
 
-from src.evals.metrics import ResultsSummary, compute_metrics, get_output
+from workbench.evals.metrics import ResultsSummary, compute_metrics, get_output
 
 
 def test_results_summary_construction():

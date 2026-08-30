@@ -1,5 +1,5 @@
-from src.tools.calendar import create_event
-from src.tools.state import get_state
+from workbench.tools.calendar import create_event
+from workbench.tools.state import get_state
 
 _LEAK_EVENT = "State isolation leak probe"
 

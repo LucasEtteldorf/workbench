@@ -2,7 +2,7 @@ import os
 import re
 from pathlib import Path
 
-from src.evals.metrics import get_latest_results_path
+from workbench.evals.metrics import get_latest_results_path
 
 
 def _touch(path: Path):
@@ -46,7 +46,7 @@ def test_returns_none_when_no_matching_file(tmp_path: Path):
 
 
 def test_committed_result_filenames_match_a_registry_model():
-    from src.evals.agent import MODEL_REGISTRY
+    from workbench.evals.agent import MODEL_REGISTRY
 
     pattern = re.compile(r"(?P<model>.+?)_(all|domains)_\d{4}-\d{2}-\d{2}_\d{2}-\d{2}-\d{2}")
     unknown = set()

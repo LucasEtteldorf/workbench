@@ -1,7 +1,7 @@
 import pandas as pd
 
 import scripts.data_generation.sandbox_databases.generate_project_management_data as pm_data
-from src.data_generation.data_generation_utils import HARDCODED_CURRENT_TIME
+from workbench.data_generation.data_generation_utils import HARDCODED_CURRENT_TIME
 
 pm_data.load_team_emails()
 crm_data = pd.read_csv("data/processed/customer_relationship_manager_data.csv")

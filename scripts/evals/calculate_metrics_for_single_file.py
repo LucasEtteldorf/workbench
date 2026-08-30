@@ -3,7 +3,7 @@ import ast
 
 import pandas as pd
 
-from src.evals.metrics import calculate_metrics
+from workbench.evals.metrics import calculate_metrics
 
 parser = argparse.ArgumentParser()
 parser.add_argument(

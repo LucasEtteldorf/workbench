@@ -4,7 +4,7 @@ from typing import Any
 
 import pandas as pd
 
-from src.data_generation.data_generation_utils import (
+from workbench.data_generation.data_generation_utils import (
     HARDCODED_CURRENT_TIME,
     format_event_duration,
     generate_and_write_tasks_and_outcomes,
@@ -17,7 +17,7 @@ from src.data_generation.data_generation_utils import (
     get_random_future_date,
     random_choice_excluding,
 )
-from src.tools import calendar
+from workbench.tools import calendar
 
 calendar_events: Any = None
 dates: Any = None

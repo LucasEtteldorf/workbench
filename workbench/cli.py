@@ -22,8 +22,8 @@ def inference() -> None:
 
     import pandas as pd
 
-    from src.evals.inference import AVAILABLE_LLMS, generate_results
-    from src.evals.metrics import calculate_metrics
+    from workbench.evals.inference import AVAILABLE_LLMS, generate_results
+    from workbench.evals.metrics import calculate_metrics
 
     logging.basicConfig(level=logging.INFO, format="%(levelname)s: %(message)s")
 
@@ -87,8 +87,8 @@ def evaluate() -> None:
     logger = logging.getLogger(__name__)
     warnings.filterwarnings("ignore")
 
-    from src.evals.inference import AVAILABLE_LLMS
-    from src.evals.metrics import ALL_DOMAINS, ResultsSummary, get_latest_results_from_dir
+    from workbench.evals.inference import AVAILABLE_LLMS
+    from workbench.evals.metrics import ALL_DOMAINS, ResultsSummary, get_latest_results_from_dir
 
     parser = argparse.ArgumentParser(description="Calculate evaluation metrics")
     parser.add_argument("--tools", action="append", default=[], help="tools to evaluate")

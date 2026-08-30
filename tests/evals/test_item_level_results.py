@@ -5,7 +5,7 @@ import pandas as pd
 import pytest
 
 from scripts.evals.export_item_level_results import COLUMNS, OUTPUT_PATH, RESULTS_ROOT, TOOLS
-from src.evals.metrics import RESULTS_SUFFIXES, get_latest_results_from_dir
+from workbench.evals.metrics import RESULTS_SUFFIXES, get_latest_results_from_dir
 
 MODEL_RESULTS_PATH = Path("retro/data/model_results.json")
 

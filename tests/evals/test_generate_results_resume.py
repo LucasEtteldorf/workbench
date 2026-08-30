@@ -5,9 +5,9 @@ from unittest.mock import MagicMock, patch
 
 import pandas as pd
 
-from src.evals.agent import AgentResult, Route
-from src.evals.inference import generate_results
-from src.tools.tool import Tool
+from workbench.evals.agent import AgentResult, Route
+from workbench.evals.inference import generate_results
+from workbench.tools.tool import Tool
 
 _FAKE_ROUTE = Route("openai/gpt-4", "https://openrouter.ai/api/v1", "fake-key", "openrouter", True)
 
@@ -16,8 +16,8 @@ def _ok_result(task: str) -> AgentResult:
     return AgentResult(output=f"done:{task}", intermediate_steps=[("calendar.get_events", {"date": "2024-01-01"})])
 
 
-@patch("src.evals.inference.reset_state")
-@patch("src.evals.inference.resolve_route", return_value=_FAKE_ROUTE)
+@patch("workbench.evals.inference.reset_state")
+@patch("workbench.evals.inference.resolve_route", return_value=_FAKE_ROUTE)
 def test_resume_skips_succeeded_and_reruns_errored(_mock_route: MagicMock, _mock_reset: MagicMock):
     tasks = [f"task_{i}" for i in range(5)]
     df = pd.DataFrame({"task": tasks, "outcome": ["[]"] * 5})
@@ -37,7 +37,7 @@ def test_resume_skips_succeeded_and_reruns_errored(_mock_route: MagicMock, _mock
                     raise RuntimeError("simulated rate_limit blip")
                 return _ok_result(task)
 
-            with patch("src.evals.inference.run_agent", side_effect=first_run):
+            with patch("workbench.evals.inference.run_agent", side_effect=first_run):
                 generate_results(csv_path, "gpt-4", workers=2, log_traces=True)
 
             results_dir = os.path.join(tmpdir, "data", "results", "calendar")
@@ -52,7 +52,7 @@ def test_resume_skips_succeeded_and_reruns_errored(_mock_route: MagicMock, _mock
                 call_counts[task] += 1
                 return _ok_result(task)
 
-            with patch("src.evals.inference.run_agent", side_effect=second_run):
+            with patch("workbench.evals.inference.run_agent", side_effect=second_run):
                 generate_results(csv_path, "gpt-4", workers=2, log_traces=True, resume=True)
 
             files_after = [f for f in os.listdir(results_dir) if f.endswith(".csv")]

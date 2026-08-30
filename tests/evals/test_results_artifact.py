@@ -4,7 +4,7 @@ from pathlib import Path
 
 import pytest
 
-from src.evals.metrics import (
+from workbench.evals.metrics import (
     get_latest_results_path,
     meta_path_for_results,
     strip_results_suffix,
@@ -62,7 +62,7 @@ def test_artifact_is_committed_and_well_formed():
 
 
 def test_artifact_matches_recomputation_for_sample_model():
-    from src.evals.metrics import get_latest_results_from_dir
+    from workbench.evals.metrics import get_latest_results_from_dir
 
     with open(ARTIFACT_PATH) as f:
         artifact = json.load(f)["models"]["Opus 4.8"]

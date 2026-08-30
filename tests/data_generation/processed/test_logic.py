@@ -1,6 +1,6 @@
 import pandas as pd
 
-from src.data_generation.data_generation_utils import get_first_free_slot
+from workbench.data_generation.data_generation_utils import get_first_free_slot
 
 
 def test_get_first_free_slot_between_others():

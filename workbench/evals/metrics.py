@@ -8,7 +8,7 @@ from dataclasses import dataclass
 
 import pandas as pd
 
-from src.evals.evaluation import (
+from workbench.evals.evaluation import (
     end_date_minor_error,
     has_side_effects,
     is_correct,

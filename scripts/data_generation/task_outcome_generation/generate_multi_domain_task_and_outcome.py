@@ -22,7 +22,7 @@ from scripts.data_generation.task_outcome_generation.generate_project_management
     get_new_task_string,
     get_random_task_dict,
 )
-from src.data_generation.data_generation_utils import (
+from workbench.data_generation.data_generation_utils import (
     HARDCODED_CURRENT_TIME,
     format_event_duration,
     generate_and_write_tasks_and_outcomes,
@@ -32,7 +32,7 @@ from src.data_generation.data_generation_utils import (
     get_natural_language_time,
     get_random_future_datetime,
 )
-from src.tools import calendar
+from workbench.tools import calendar
 
 emails_data: Any = None
 calendar_events: Any = None

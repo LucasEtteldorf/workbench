@@ -1,5 +1,5 @@
-from src.tools import analytics, calendar, company_directory, customer_relationship_manager, email, project_management
-from src.tools.tool import Tool
+from workbench.tools import analytics, calendar, company_directory, customer_relationship_manager, email, project_management
+from workbench.tools.tool import Tool
 
 tools_with_side_effects: list[Tool] = [
     calendar.create_event,

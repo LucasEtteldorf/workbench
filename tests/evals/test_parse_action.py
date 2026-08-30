@@ -1,7 +1,7 @@
 import pytest
 
-from src.evals import agent
-from src.evals.agent import PARSE_ERROR, parse_action
+from workbench.evals import agent
+from workbench.evals.agent import PARSE_ERROR, parse_action
 
 
 def test_parse_action_fenced_tool_call():

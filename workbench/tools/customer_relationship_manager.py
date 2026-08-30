@@ -2,9 +2,9 @@ import json
 
 import pandas as pd
 
-from src.tools._utils import DEFAULT_SEARCH_RESULT_LIMIT, delete_record, generate_next_id, normalize_email
-from src.tools.state import get_state
-from src.tools.tool import tool
+from workbench.tools._utils import DEFAULT_SEARCH_RESULT_LIMIT, delete_record, generate_next_id, normalize_email
+from workbench.tools.state import get_state
+from workbench.tools.tool import tool
 
 VALID_STATUSES = ["Qualified", "Won", "Lost", "Lead", "Proposal"]
 VALID_PRODUCT_INTERESTS = ["Software", "Hardware", "Services", "Consulting", "Training"]

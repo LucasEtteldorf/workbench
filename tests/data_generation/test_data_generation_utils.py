@@ -3,7 +3,7 @@ import random
 import numpy as np
 import pandas as pd
 
-from src.data_generation.data_generation_utils import (
+from workbench.data_generation.data_generation_utils import (
     format_event_duration,
     generate_datetime_between,
     generate_end_time,

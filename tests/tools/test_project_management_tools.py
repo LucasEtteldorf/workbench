@@ -3,8 +3,8 @@ import json
 import pandas as pd
 import pytest
 
-from src.tools import project_management
-from src.tools.state import get_state, reset_state
+from workbench.tools import project_management
+from workbench.tools.state import get_state, reset_state
 
 test_tasks = [
     {

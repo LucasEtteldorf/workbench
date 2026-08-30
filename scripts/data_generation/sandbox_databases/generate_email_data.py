@@ -5,7 +5,7 @@ import numpy as np
 import pandas as pd
 from tqdm import tqdm
 
-from src.data_generation.data_generation_utils import create_email
+from workbench.data_generation.data_generation_utils import create_email
 
 CONTENT_PAIRS_PATH = "data/raw/email_content_pairs.csv"
 

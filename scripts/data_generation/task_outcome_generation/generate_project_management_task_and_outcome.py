@@ -4,7 +4,7 @@ from typing import Any
 import pandas as pd
 
 import scripts.data_generation.sandbox_databases.generate_project_management_data as pm_data
-from src.data_generation.data_generation_utils import (
+from workbench.data_generation.data_generation_utils import (
     HARDCODED_CURRENT_TIME,
     generate_and_write_tasks_and_outcomes,
     get_first_name,

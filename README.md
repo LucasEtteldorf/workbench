@@ -120,7 +120,7 @@ Useful flags:
 - `--log_traces` — also write the full per-task LLM trace as JSON alongside the results CSV.
 - `--resume` — resume the most recent matching run: keep rows with an empty error and only re-run missing or errored tasks.
 
-The available model names are the keys of `MODEL_REGISTRY` in [`src/evals/agent.py`](src/evals/agent.py). Current entries include `claude-fable-5`, `gpt-5.4`, `gpt-5-nano`, `claude-sonnet-4.6`, `gemini-3-flash`, `gemini-2.5-flash`, `gemini-3.1-flash-lite`, `qwen-3.5-flash`, `deepseek-v4-pro`, `mistral-small-2603`, `mistral-medium-3-5`, plus the original-paper models (`gpt-4`, `gpt-3.5`, `claude-2`, `llama2-70b`, `mixtral-8x7b`).
+The available model names are the keys of `MODEL_REGISTRY` in [`workbench/evals/agent.py`](workbench/evals/agent.py). Current entries include `claude-fable-5`, `gpt-5.4`, `gpt-5-nano`, `claude-sonnet-4.6`, `gemini-3-flash`, `gemini-2.5-flash`, `gemini-3.1-flash-lite`, `qwen-3.5-flash`, `deepseek-v4-pro`, `mistral-small-2603`, `mistral-medium-3-5`, plus the original-paper models (`gpt-4`, `gpt-3.5`, `claude-2`, `llama2-70b`, `mixtral-8x7b`).
 
 #### Run inference for all domains and models
 
@@ -130,11 +130,11 @@ uv run scripts/inference/generate_all_results.py
 
 #### Run inference for a new agent
 
-The agent layer was rewritten to call OpenRouter directly (no LangChain). To experiment with a new agent there are three entry points, all in [`src/evals/agent.py`](src/evals/agent.py):
+The agent layer was rewritten to call OpenRouter directly (no LangChain). To experiment with a new agent there are three entry points, all in [`workbench/evals/agent.py`](workbench/evals/agent.py):
 
 1. **Different prompt, same agent** — edit `PREFIX`, `SUFFIX`, or `ACT_WITHOUT_CONFIRMATION_SUFFIX`, or change `build_system_prompt`.
 2. **New model** — add an entry to `MODEL_REGISTRY` mapping a friendly name to a `ModelConfig(model_id, supports_temperature, provider)` whose `model_id` is the OpenRouter slug (e.g. `openai/...`) and whose `provider` is `openai`, `anthropic`, `google`, or `openrouter`. Direct providers strip the slug prefix automatically; see "Routing" above.
-3. **A different agent loop entirely** — implement an alternative to `run_agent` (ReAct text parsing) or `run_agent_structured` (native tool calling) and dispatch to it from `src/evals/inference.py:_run_single_task`.
+3. **A different agent loop entirely** — implement an alternative to `run_agent` (ReAct text parsing) or `run_agent_structured` (native tool calling) and dispatch to it from `workbench/evals/inference.py:_run_single_task`.
 
 ### Development
 

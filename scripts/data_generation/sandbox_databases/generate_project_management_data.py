@@ -8,7 +8,7 @@ import numpy as np
 import pandas as pd
 from tqdm import tqdm
 
-from src.data_generation.data_generation_utils import HARDCODED_CURRENT_TIME
+from workbench.data_generation.data_generation_utils import HARDCODED_CURRENT_TIME
 
 SEED_DATA_DIR = Path(__file__).parent.parent / "seed_data"
 PM_SEED = json.loads((SEED_DATA_DIR / "project_management.json").read_text())

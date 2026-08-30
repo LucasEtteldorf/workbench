@@ -1,7 +1,7 @@
 import json
 
-from src.tools.state import get_state
-from src.tools.tool import tool
+from workbench.tools.state import get_state
+from workbench.tools.tool import tool
 
 
 @tool("company_directory.find_email_address")

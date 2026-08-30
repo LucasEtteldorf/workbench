@@ -34,9 +34,9 @@ from dotenv import load_dotenv  # noqa: E402
 
 load_dotenv(_ROOT / ".env")
 
-from src.evals.agent import ACT_WITHOUT_CONFIRMATION_SUFFIX, _sanitized_tool_schemas  # noqa: E402
-from src.evals.inference import HARDCODED_CURRENT_TIME, get_toolkits  # noqa: E402
-from src.evals.metrics import ALL_DOMAINS as DOMAINS  # noqa: E402
+from workbench.evals.agent import ACT_WITHOUT_CONFIRMATION_SUFFIX, _sanitized_tool_schemas  # noqa: E402
+from workbench.evals.inference import HARDCODED_CURRENT_TIME, get_toolkits  # noqa: E402
+from workbench.evals.metrics import ALL_DOMAINS as DOMAINS  # noqa: E402
 
 CHARS_PER_TOKEN = 4.0
 
