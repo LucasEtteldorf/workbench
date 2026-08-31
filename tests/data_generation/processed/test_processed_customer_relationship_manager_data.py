@@ -4,7 +4,7 @@ import scripts.data_generation.sandbox_databases.generate_project_management_dat
 from workbench.data_generation.data_generation_utils import HARDCODED_CURRENT_TIME
 
 pm_data.load_team_emails()
-crm_data = pd.read_csv("data/processed/customer_relationship_manager_data.csv")
+crm_data = pd.read_csv("workbench/data/processed/customer_relationship_manager_data.csv")
 
 
 def test_no_two_customers_same_name():

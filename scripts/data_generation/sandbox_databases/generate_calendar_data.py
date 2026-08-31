@@ -11,7 +11,7 @@ def generate_data() -> None:
     random.seed(42)
     np.random.seed(42)
     event_names = pd.read_csv("data/raw/events.csv", header=None)
-    emails = pd.read_csv("data/raw/email_addresses.csv", header=None)
+    emails = pd.read_csv("workbench/data/raw/email_addresses.csv", header=None)
     events = pd.DataFrame(columns=pd.Index(["event_id", "event_name", "participant_email", "event_start", "duration"]))
 
     for _ in tqdm(range(300)):

@@ -1,6 +1,6 @@
 import pandas as pd
 
-calendar_events = pd.read_csv("data/processed/calendar_events.csv").sort_values("event_start")
+calendar_events = pd.read_csv("workbench/data/processed/calendar_events.csv").sort_values("event_start")
 
 
 def test_no_two_events_overlap():

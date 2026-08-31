@@ -2,7 +2,7 @@ import pandas as pd
 
 from workbench.data_generation.data_generation_utils import HARDCODED_CURRENT_TIME
 
-email_data = pd.read_csv("data/processed/emails.csv").sort_values("sent_datetime")
+email_data = pd.read_csv("workbench/data/processed/emails.csv").sort_values("sent_datetime")
 email_data["send_date"] = pd.to_datetime(email_data["sent_datetime"]).dt.date
 
 

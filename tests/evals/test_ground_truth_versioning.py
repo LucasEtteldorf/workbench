@@ -5,6 +5,7 @@ from pathlib import Path
 import pytest
 
 from workbench.evals.metrics import (
+    GROUND_TRUTH_DIR,
     CURRENT_GROUND_TRUTH_VERSION,
     get_latest_results_from_dir,
     get_latest_results_path,
@@ -35,7 +36,7 @@ def test_results_with_explicit_version_in_meta(tmp_path: Path):
 
 def test_ground_truth_path_current_is_top_level():
     path = ground_truth_path("calendar", CURRENT_GROUND_TRUTH_VERSION)
-    assert path == os.path.join("data", "processed", "tasks_and_outcomes", "calendar_tasks_and_outcomes.csv")
+    assert path == os.path.join(GROUND_TRUTH_DIR, "calendar_tasks_and_outcomes.csv")
     assert os.path.exists(path)
 
 

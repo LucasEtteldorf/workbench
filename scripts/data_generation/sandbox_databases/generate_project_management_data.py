@@ -30,7 +30,7 @@ def load_team_emails() -> None:
     if team_member_emails is not None:
         return
 
-    team_member_emails = pd.read_csv("data/raw/email_addresses.csv", header=None).values.flatten()
+    team_member_emails = pd.read_csv("workbench/data/raw/email_addresses.csv", header=None).values.flatten()
     team_with_no_overdue_tasks = team_member_emails[: int(len(team_member_emails) / 3)]
     num_teams = 4
     backend_team_emails = team_member_emails[: len(team_member_emails) // num_teams]

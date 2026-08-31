@@ -3,7 +3,7 @@ import pandas as pd
 import scripts.data_generation.sandbox_databases.generate_project_management_data as pm_data
 
 pm_data.load_team_emails()
-project_management_data = pd.read_csv("data/processed/project_tasks.csv")
+project_management_data = pd.read_csv("workbench/data/processed/project_tasks.csv")
 
 
 def test_no_two_tasks_same_name_same_person():

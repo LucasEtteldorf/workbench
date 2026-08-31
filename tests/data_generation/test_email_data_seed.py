@@ -7,7 +7,7 @@ from scripts.data_generation.sandbox_databases import generate_email_data
 
 FROZEN_SEED_CHECKSUMS = {
     "data/raw/email_content_pairs.csv": "4e5f3ca71a0495571936fa36f076ab2868d546d2ad96780e5c9ebb661a8c5d5d",
-    "data/raw/email_addresses.csv": "d9227ee1a072e528c3735afea166a56e5d2e88f4c98dc7a0beba035ff0efcc2a",
+    "workbench/data/raw/email_addresses.csv": "d9227ee1a072e528c3735afea166a56e5d2e88f4c98dc7a0beba035ff0efcc2a",
     "data/raw/events.csv": "0abb179439488eeb1c45a1760ddf3628c37af04fd9bc714026c2e09dd836a0fd",
 }
 
