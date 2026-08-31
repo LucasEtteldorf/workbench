@@ -1,6 +1,6 @@
 [project]
 name = "workbench"
-version = "0.1.0+49c7dfd"
+version = "0.1.0+49c7dfd.2"
 description = "LLM tool-use evaluation benchmark"
 requires-python = ">=3.12"
 dependencies = [
