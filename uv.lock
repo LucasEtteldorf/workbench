@@ -1136,6 +1136,7 @@ dev = [
     { name = "pyright" },
     { name = "pytest" },
     { name = "ruff" },
+    { name = "workbench", extra = ["scaffold"] },
 ]
 
 [package.metadata]
@@ -1158,4 +1159,5 @@ dev = [
     { name = "pyright", specifier = ">=1.1.390" },
     { name = "pytest", specifier = ">=7.4" },
     { name = "ruff", specifier = ">=0.4" },
+    { name = "workbench", extras = ["scaffold"] },
 ]

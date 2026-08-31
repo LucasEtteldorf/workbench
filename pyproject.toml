@@ -22,6 +22,8 @@ scaffold = [
 
 [dependency-groups]
 dev = [
+    # The suite covers the scaffold too, so the extra is installed for development
+    "workbench[scaffold]",
     "pandas-stubs>=2.1",
     "pre-commit>=4.5.1",
     "pyright>=1.1.390",
